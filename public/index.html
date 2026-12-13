@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knapsack</title>
+<meta name="description" content="Knapsack: one bag per course or project, holding its todos, links, notes, files and schedule.">
+<meta name="theme-color" content="#2337c6">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="side">
+  <div class="brand"><img src="icon.svg" alt="" width="28" height="28"><b>Knapsack</b><span id="clock"></span></div>
+  <input id="q" type="search" placeholder="Search everything  (Ctrl+K)" aria-label="Search everything" autocomplete="off">
+  <nav id="nav">
+    <a href="#today" data-r="today">Today</a>
+    <a href="#bags" data-r="bags">All bags</a>
+    <a href="#todos" data-r="todos">All todos</a>
+    <a href="#timetable" data-r="timetable">Timetable</a>
+    <a href="#cf" data-r="cf">Codeforces</a>
+  </nav>
+  <div class="bh"><span>Bags</span><button type="button" id="newBag">+ New bag</button></div>
+  <div id="bagList"></div>
+  <button type="button" id="arch" class="slnk">Show archived</button>
+  <div class="foot"><a href="#settings" data-r="settings" id="setL">Settings</a><span id="conn" class="conn"></span></div>
+</aside>
+<main id="main"><p class="mut">Loading…</p></main>
+<dialog id="dlg"><form id="df" method="dialog"></form></dialog>
+<div id="toast" role="status"><span id="tm"></span><button type="button" id="undo">Undo</button></div>
+<input type="file" id="fileIn" multiple hidden>
+<script src="app.js"></script>
+</body>
+</html>

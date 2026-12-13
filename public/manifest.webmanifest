@@ -1,0 +1,13 @@
+{
+  "name": "Knapsack",
+  "short_name": "Knapsack",
+  "description": "One bag per course or project: todos, links, notes, files and schedule in one place.",
+  "start_url": "/#today",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0e1330",
+  "theme_color": "#2337c6",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "knapsack",
+  "version": "0.1.0",
+  "description": "A local-first workspace for students and developers: one bag per course or project holding its todos, links, notes, files, folders and schedule.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js --open",
+    "serve": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["productivity", "todo", "workspace", "students", "local-first", "codeforces", "timetable"],
+  "license": "MIT"
+}
