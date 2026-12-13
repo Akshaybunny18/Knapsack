@@ -543,7 +543,7 @@ function editBag(b) {
     if (isNew) location.hash = '#bag-' + b.id;
   }, isNew ? null : () => {
     const n = ['todos', 'links', 'notes', 'files'].reduce((a, k) => a + S[k].filter(x => x.bag === b.id).length, 0);
-    if (!confirm(`Delete “${b.name}” and its ${n} todos, links, notes and files?\n\nFiles Knapsack stored are moved to its data\\trash folder; files in your own folders are not touched. Archiving keeps everything instead.`)) return false;
+    if (!confirm(`Delete “${b.name}” and its ${n} todos, links, notes and files?\n\nFiles Knapsack stored are moved to its trash folder (data/trash); files in your own folders are not touched. Archiving keeps everything instead.`)) return false;
     call('DELETE', '/api/bags/' + b.id).then(() => { location.hash = '#bags'; load(); }).catch(e => flash('Not deleted: ' + e.message));
   });
 }
@@ -673,7 +673,7 @@ main.addEventListener('click', e => {
     else if (act === 'fshow' && item) openOnPc('file-folder', item.id);
     else if (act === 'fdel' && item) {
       if (item.path) { removeWithUndo('files', item, `Removed “${item.name}” from this bag. The file is still in your folder.`); }
-      else if (confirm(`Delete “${item.name}”? It moves to Knapsack's data\\trash folder.`)) del('files', item.id);
+      else if (confirm(`Delete “${item.name}”? It moves to Knapsack's trash folder (data/trash).`)) del('files', item.id);
     }
     else if (act === 'openlink' && item) {
       if (e.ctrlKey || e.metaKey || e.shiftKey) return; // let the page open it normally

@@ -1,0 +1,22 @@
+# Knapsack requirements
+#
+# Knapsack is a Node.js app with NO packages to install: no `npm install`, no `pip install`.
+# Every line here is a comment, so `pip install -r requirements.txt` safely does nothing.
+#
+# Required
+#   Node.js 18 or newer   https://nodejs.org   (check with: node --version)
+#     Ubuntu/Debian: the apt package is often too old. Use one of:
+#       curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash - && sudo apt install -y nodejs
+#       or nvm: https://github.com/nvm-sh/nvm  then  nvm install 22
+#     macOS: brew install node      Windows: winget install OpenJS.NodeJS.LTS
+#
+# Recommended
+#   A Chromium browser (Chrome, Edge, Brave, Chromium or Vivaldi) so Knapsack opens as its own app window.
+#   Without one it opens in a normal browser tab.
+#
+# Optional
+#   VS Code with the `code` command on PATH, for "Open in VS Code" on a bag's folders.
+#   Linux: xdg-utils (xdg-open), for opening files, folders and links. Most desktops already have it.
+#   Internet access, only for the Codeforces page and for fetching the titles of links you add.
+#
+# Works on Windows 10/11, macOS and Linux (tested on Windows; macOS and Linux reports welcome).

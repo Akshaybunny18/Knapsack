@@ -18,7 +18,7 @@ It runs entirely on your computer. No account, no cloud, no tracking. Your data 
 
 ## Install
 
-You need [Node.js](https://nodejs.org) 18 or newer. There is nothing to `npm install`: Knapsack has no dependencies.
+Knapsack runs on **Windows, macOS and Linux**. It needs [Node.js](https://nodejs.org) 18 or newer and nothing else: there is nothing to `npm install`. See [requirements.txt](requirements.txt) for the full list.
 
 ```sh
 git clone https://github.com/Akshaybunny18/Knapsack.git
@@ -26,17 +26,41 @@ cd Knapsack
 npm start
 ```
 
-`npm start` starts the server and opens Knapsack as its own app window: a Chrome, Edge or Brave window with no tabs or address bar, which you can pin to the taskbar. Without those browsers it opens in a normal tab.
+`npm start` starts the server and opens Knapsack as its own app window: a Chrome, Edge, Brave or Chromium window with no tabs or address bar, which you can pin to your taskbar or dock. Without one of those browsers it opens in a normal tab.
 
-**Windows:** double-click `Knapsack.vbs` to start it with no console window. To add Desktop and Start-menu shortcuts, run:
+### Windows
+
+Double-click `Knapsack.vbs` to start it with no console window. To add Desktop and Start-menu shortcuts:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scripts\create-shortcut.ps1
 ```
 
-**macOS / Linux:** `./start.sh`
+### Ubuntu and other Linux
 
-To stop Knapsack, go to Settings → Stop Knapsack. Starting it again while it's running just brings up a window.
+Check `node --version` first. **Ubuntu's own `apt install nodejs` is often older than 18**, and Knapsack won't start on it. Install a current Node instead:
+
+```sh
+curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
+sudo apt install -y nodejs
+```
+
+(or use [nvm](https://github.com/nvm-sh/nvm): `nvm install 22`). Then:
+
+```sh
+./start.sh                     # start Knapsack
+sh scripts/install-linux.sh    # optional: add it to your applications menu and Desktop
+```
+
+### macOS
+
+Install Node with `brew install node` or from nodejs.org. Then double-click `Knapsack.command` in Finder, or run `./start.sh`. The first time, macOS may block the file; right-click it and choose **Open**.
+
+### Stopping
+
+Go to Settings → Stop Knapsack. Starting it again while it's running just brings up a window.
+
+> Developed and tested on Windows. The macOS and Linux paths follow each platform's standard tools (`open`, `xdg-open`) but have had less testing, so please [open an issue](https://github.com/Akshaybunny18/Knapsack/issues) if something doesn't work.
 
 ## Your data
 
